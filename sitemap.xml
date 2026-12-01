@@ -1,43 +1,43 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://OHDSI.github.io/HealthSystems/resources.html</loc>
-    <lastmod>2026-10-20T11:19:43.777Z</lastmod>
-  </url>
-  <url>
-    <loc>https://OHDSI.github.io/HealthSystems/community/get-involved.html</loc>
-    <lastmod>2026-10-20T11:19:43.775Z</lastmod>
-  </url>
-  <url>
-    <loc>https://OHDSI.github.io/HealthSystems/etl-mapping/ehr-source-systems.html</loc>
-    <lastmod>2026-10-20T11:19:43.776Z</lastmod>
-  </url>
-  <url>
-    <loc>https://OHDSI.github.io/HealthSystems/etl-mapping/terminology-mapping/converting_ndc.html</loc>
-    <lastmod>2026-10-20T11:19:43.776Z</lastmod>
-  </url>
-  <url>
-    <loc>https://OHDSI.github.io/HealthSystems/index.html</loc>
-    <lastmod>2026-10-20T11:19:43.776Z</lastmod>
-  </url>
-  <url>
-    <loc>https://OHDSI.github.io/HealthSystems/contribute/submit_mappings.html</loc>
-    <lastmod>2026-10-20T11:19:43.776Z</lastmod>
-  </url>
-  <url>
     <loc>https://OHDSI.github.io/HealthSystems/etl-mapping/overview.html</loc>
-    <lastmod>2026-10-20T11:19:43.776Z</lastmod>
-  </url>
-  <url>
-    <loc>https://OHDSI.github.io/HealthSystems/etl-mapping/terminology-mapping/terminology-mapping.html</loc>
-    <lastmod>2026-10-20T11:19:43.776Z</lastmod>
+    <lastmod>2026-12-01T15:26:21.638Z</lastmod>
   </url>
   <url>
     <loc>https://OHDSI.github.io/HealthSystems/etl-mapping/data-governance.html</loc>
-    <lastmod>2026-10-20T11:19:43.776Z</lastmod>
+    <lastmod>2026-12-01T15:26:21.638Z</lastmod>
+  </url>
+  <url>
+    <loc>https://OHDSI.github.io/HealthSystems/etl-mapping/terminology-mapping/converting_ndc.html</loc>
+    <lastmod>2026-12-01T15:26:21.638Z</lastmod>
+  </url>
+  <url>
+    <loc>https://OHDSI.github.io/HealthSystems/community/get-involved.html</loc>
+    <lastmod>2026-12-01T15:26:21.637Z</lastmod>
+  </url>
+  <url>
+    <loc>https://OHDSI.github.io/HealthSystems/contribute/submit_mappings.html</loc>
+    <lastmod>2026-12-01T15:26:21.638Z</lastmod>
+  </url>
+  <url>
+    <loc>https://OHDSI.github.io/HealthSystems/resources.html</loc>
+    <lastmod>2026-12-01T15:26:21.640Z</lastmod>
+  </url>
+  <url>
+    <loc>https://OHDSI.github.io/HealthSystems/index.html</loc>
+    <lastmod>2026-12-01T15:26:21.638Z</lastmod>
   </url>
   <url>
     <loc>https://OHDSI.github.io/HealthSystems/community/presentations.html</loc>
-    <lastmod>2026-10-20T11:19:43.776Z</lastmod>
+    <lastmod>2026-12-01T15:26:21.638Z</lastmod>
+  </url>
+  <url>
+    <loc>https://OHDSI.github.io/HealthSystems/etl-mapping/terminology-mapping/terminology-mapping.html</loc>
+    <lastmod>2026-12-01T15:26:21.638Z</lastmod>
+  </url>
+  <url>
+    <loc>https://OHDSI.github.io/HealthSystems/etl-mapping/ehr-source-systems.html</loc>
+    <lastmod>2026-12-01T15:26:21.638Z</lastmod>
   </url>
 </urlset>

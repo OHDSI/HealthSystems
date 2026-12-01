@@ -5,6 +5,9 @@
 <h2><%- item.category %></h2>
 <p><%- item.description %></p>
 <% if (item.video) { %>
+<% if (item.video_heading) { %><h3><%= item.video_heading %></h3><% } %>
+<% if (item.video_faculty) { %><p><strong>Faculty:</strong> <%= item.video_faculty %></p><% } %>
+<% if (item.video_summary) { %><p><%= item.video_summary %></p><% } %>
 <div class="ratio ratio-16x9 mb-4">
   <iframe src="https://www.youtube.com/embed/<%- item.video %>" title="<%= item.video_title || item.category %>" allow="accelerometer; encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe>
 </div>

@@ -4,6 +4,12 @@
 <% for (const item of items) { %>
 <h2><%- item.category %></h2>
 <p><%- item.description %></p>
+<% if (item.video) { %>
+<div class="ratio ratio-16x9 mb-4">
+  <iframe src="https://www.youtube.com/embed/<%- item.video %>" title="<%= item.video_title || item.category %>" allow="accelerometer; encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe>
+</div>
+<% } %>
+<% if (item.tiles && item.tiles.length > 0) { %>
 <div class="list table-responsive">
   <table class="table table-striped">
     <thead>
@@ -32,6 +38,7 @@
     </tbody>
   </table>
 </div>
+<% } %>
 <% } %>
 
 ```

@@ -1,6 +1,14 @@
 - category: 2026 OHDSI Symposium
   description: |
-    Presentations and materials from the 2026 OHDSI Global Symposium. Presentation links and slides will be posted here.
+    Presentations and materials from the 2026 OHDSI Global Symposium.
+
+    <strong>Tutorial: Mastering OMOP: Transforming EHR Data with Practical Strategies, Best Practices, and OHDSI Integration</strong>
+    (Melanie Philofsky, EPAM Systems; Rakesh Babu, Atlantic Health System). This 4-hour workshop covers
+    the foundation and evolution of the OMOP CDM, building and maintaining a pragmatic OMOP CDM for a
+    health system (vocabulary mapping, customized data quality checks), and joining OHDSI's collaborative networks.
+  video: Gg3cWPxZaA4
+  video_title: 'Mastering OMOP: Transforming EHR Data with Practical Strategies, Best Practices, and OHDSI Integration'
+  # TODO: add tutorial slide/file rows (title, href, presenter, date) below
   tiles: []
 
 - category: FAQs

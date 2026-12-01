@@ -90,9 +90,9 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: ['listing-category','listing-description','listing-video','listing-video_title','listing-tiles',{ data: ['index'] },{ data: ['categories'] }],
+      valueNames: ['listing-category','listing-description','listing-video','listing-video_title','listing-video_heading','listing-video_faculty','listing-video_summary','listing-tiles',{ data: ['index'] },{ data: ['categories'] }],
       
-      searchColumns: ["listing-category","listing-description","listing-video","listing-video_title","listing-tiles"],
+      searchColumns: ["listing-category","listing-description","listing-video","listing-video_title","listing-video_heading","listing-video_faculty","listing-video_summary","listing-tiles"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
@@ -481,13 +481,14 @@ window.Quarto = {
 <div class="quarto-listing quarto-listing-container-custom" id="listing-listing">
 <h2 class="anchored">2026 OHDSI Symposium</h2>
 <p>Presentations and materials from the 2026 OHDSI Global Symposium.
-
-&lt;strong&gt;Tutorial: Mastering OMOP: Transforming EHR Data with Practical Strategies, Best Practices, and OHDSI Integration&lt;/strong&gt;
-(Melanie Philofsky, EPAM Systems; Rakesh Babu, Atlantic Health System). This 4-hour workshop covers
-the foundation and evolution of the OMOP CDM, building and maintaining a pragmatic OMOP CDM for a
-health system (vocabulary mapping, customized data quality checks), and joining OHDSI's collaborative networks.
 </p>
 
+<h3 class="anchored">Tutorial: Mastering OMOP: Transforming EHR Data with Practical Strategies, Best Practices, and OHDSI Integration</h3>
+<p><strong>Faculty:</strong> Melanie Philofsky (EPAM Systems), Rakesh Babu (Atlantic Health System), Eugene Paulenkovich (EPAM Systems)</p>
+<p>This 4-hour workshop covers the foundation and evolution of the OMOP CDM, building and maintaining
+a pragmatic OMOP CDM for a health system (vocabulary mapping, customized data quality checks),
+and joining OHDSI's collaborative networks.
+</p>
 <div class="ratio ratio-16x9 mb-4">
   <iframe src="https://www.youtube.com/embed/Gg3cWPxZaA4" title="Mastering OMOP: Transforming EHR Data with Practical Strategies, Best Practices, and OHDSI Integration" allow="accelerometer; encrypted-media; picture-in-picture; fullscreen" allowfullscreen="" loading="lazy"></iframe>
 </div>
